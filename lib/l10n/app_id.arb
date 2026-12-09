@@ -1,0 +1,15 @@
+{
+  "@@locale": "id",
+  "bookCatalog": "Katalog Buku",
+  "addBook": "Tambah Buku",
+  "delete": "Hapus",
+  "title": "Judul",
+  "author": "Penulis",
+  "readingStatus": "Status Baca",
+  "notRead": "Belum Dibaca",
+  "read": "Sudah Dibaca",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterBookTitle": "Masukkan judul buku",
+  "enterAuthorName": "Masukkan nama penulis"
+}

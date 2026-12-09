@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "bookCatalog": "Book Catalog",
+  "addBook": "Add Book",
+  "delete": "Delete",
+  "title": "Title",
+  "author": "Author",
+  "readingStatus": "Reading Status",
+  "notRead": "Not Read",
+  "read": "Read",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "enterBookTitle": "Enter book title",
+  "enterAuthorName": "Enter author name"
+}
